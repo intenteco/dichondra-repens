@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-dichondra-repens",
+      "url": "https://id.biodiversity.org.au/node/apni/2886410",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Dichondra repens"
+    },
+    {
+      "id": "gbif-dichondra-repens",
+      "url": "https://www.gbif.org/species/2928667",
+      "kind": "page",
+      "title": "GBIF - Dichondra repens J.R.Forst. & G.Forst."
+    },
+    {
+      "id": "ala-dichondra-repens",
+      "url": "https://bie.ala.org.au/search?q=Dichondra+repens",
+      "kind": "page",
+      "title": "ALA species page search - Dichondra repens"
+    },
+    {
+      "id": "vicflora-dichondra-repens",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Dichondra+repens",
+      "kind": "page",
+      "title": "VicFlora - Dichondra repens"
+    },
+    {
+      "id": "plantnet-dichondra-repens",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Dichondra+repens",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Dichondra repens"
+    },
+    {
+      "id": "austraits-dichondra-repens",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-dichondra-repens",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Dichondra%20repens%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}
