@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:dichondra_repens:organ:> .
 
 qualia:dichondra_repens a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:dichondra_repens> , <did:q42:taxon:dichondra-repens> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:dichondra_repens> , <did:q42:taxon:dichondra-repens> ;
     rdfs:label "Kidney Weed"@en , "Dichondra repens J.R.Forst. & G.Forst."@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Dichondra repens J.R.Forst. & G.Forst." ;
@@ -31,7 +31,7 @@ qualia:dichondra_repens a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2886410> ;
     q42:alaMatch "Dichondra repens [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/2928667> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/2928667> ;
     q42:alaOccurrenceRecords "60359"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "37548"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "15787"^^xsd:integer ] ;

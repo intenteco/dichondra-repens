@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:dichondra-repens:> .
 
 qualia:dichondra_repens a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:dichondra_repens> , <did:q42:taxon:dichondra-repens> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:dichondra_repens> , <did:q42:taxon:dichondra-repens> ;
     dct:title "Dichondra repens J.R.Forst. & G.Forst. (Kidney Weed) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

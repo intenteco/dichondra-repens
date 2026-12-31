@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 276456,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\dichondra-repens-16g-20261120-230219-477-287c00\\dichondra-repens.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs/dichondra-repens-16g-20261120-230219-477-287c00/dichondra-repens.10d",
     "sha256": "cd4b4b57f4946b092f121f4fa71881de2cbb897a3e887a27795fb42ff97b96c2"
   },
   "textures": {
