@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 624960,
-    "path": "\\\\?\\C:\\github\\eco-intent\\dichondra-repens\\dist\\dichondra-repens-pbr.10d",
+    "path": "dichondra-repens/dist/dichondra-repens-pbr.10d",
     "sha256": "92e5ac7db96142c7490788c93260fca73f83eaa64c71654889ae816d23bca47a"
   },
   "textures": {
     "asset_key": "outputs/dichondra-repens-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\dichondra-repens\\dist\\dichondra-repens.hmc",
+    "hmc_path": "dichondra-repens/dist/dichondra-repens.hmc",
     "hmc_sha256": "6836c49bc427886d7627552ec06dc041ef8905f82acd8c995faeef8a07eb6de0",
     "requested": 0,
     "resident": 0
